@@ -1,0 +1,17 @@
+# picoCTF/Forensicsの解説
+### Easy
+1. [Binary Digits](https://qiita.com/astsec/items/0608a8625804a98b5995)
+2. [Riddle Registry](https://qiita.com/astsec/items/b2066a498ed9d2a77082)
+3. [Hidden in plainsight](https://qiita.com/astsec/items/2b440c2e063520aa05cb)
+4. [Flag in Flame](https://qiita.com/astsec/items/21b661af564d8afc174b)
+5. [Corrupted file](https://qiita.com/astsec/items/1d88a73c07caae3a2b8d)
+6. [DISKO 1](https://qiita.com/astsec/items/0904dc5060bd8713dc73)
+7. [RED](https://qiita.com/astsec/items/0a1dc54bea84ece80544)
+8. [Ph4nt0m 1ntrud3r](https://qiita.com/astsec/items/8bb44ccacf0c6c3f4cff)
+9. [Verify](https://qiita.com/astsec/items/2f569839c4660ab81245)
+10. [Scan Surprise](https://qiita.com/astsec/items/69987ba1cd485119b1ad)
+11. [Secret of the Polyglot](https://qiita.com/astsec/items/b45a2c1b1c9b8cb7b62c)
+12. [CanYouSee](https://qiita.com/astsec/items/be2e10ecded501f68070)
+13. [WPA-ing Out](https://qiita.com/astsec/items/601f3c9ef3f77db224c5)
+14. [information](https://qiita.com/astsec/items/b606add26afee5ccdcd3)
+15. [Glory of the Garden](https://qiita.com/astsec/items/6e92b2a63bbaf2bd2fe3)
